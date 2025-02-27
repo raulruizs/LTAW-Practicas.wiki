@@ -2,7 +2,7 @@
 
 Por hacer:
 ![](https://github.com/raulruizs/LTAW-Practicas/blob/main/P0/hogwarts.jpg?raw=true)
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
+**### Índice**
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
