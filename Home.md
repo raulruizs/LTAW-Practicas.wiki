@@ -1,6 +1,5 @@
 # Welcome to the LTAW-Practicas wiki!
 
-Por hacer:
 ![](https://github.com/raulruizs/LTAW-Practicas/blob/main/P0/hogwarts.jpg?raw=true)
 # Índice:
   - La documentación de cada una de las prácticas que realizaré en la asignatura se encuentran en los enlaces de la derecha de esta wiki.
