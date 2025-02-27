@@ -1,8 +1,7 @@
-**### Welcome to my LTAW-Practicas wiki!**
+**Welcome to the LTAW-Practicas wiki!**
 
 Por hacer:
-
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
+![](https://github.com/raulruizs/LTAW-Practicas/blob/main/P0/hogwarts.jpg?raw=true)
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
