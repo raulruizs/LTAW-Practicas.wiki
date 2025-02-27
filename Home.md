@@ -1,10 +1,13 @@
-**Welcome to the LTAW-Practicas wiki!**
+# Welcome to the LTAW-Practicas wiki!
 
 Por hacer:
 ![](https://github.com/raulruizs/LTAW-Practicas/blob/main/P0/hogwarts.jpg?raw=true)
-**###Índice**
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+# Índice:
+  - La documentación de cada una de las prácticas que realizaré en la asignatura se encuentran en los enlaces de la derecha de esta wiki.
+
+Me llamo Raúl, tengo 24 años y estoy cursando el grado de Ingeniería en Sistemas Audiovisuales y Multimedia
+
+El equipo con el que llevaré a cabo las prácticas es el siguiente:
+- HP Pavilion x360 Laptop, se trata de un ordenador portátil 360º el cual puedo rotar y convertir en tablet, para utilizarlo de manera táctil, lo cual en muchos casos de la asignatura me puede servir de gran ayuda y cuenta con un procesador 13th Gen Intel(R) Core(TM) i5-1335U.
+- También utilizo un monitor ASUS TUF Gaming VG249Q de 23.8", el cual utilizaré ocasionalmente para trabajar más cómodo.
+## Licencia: CC-By-SA
