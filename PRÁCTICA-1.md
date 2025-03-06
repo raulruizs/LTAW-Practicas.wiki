@@ -23,7 +23,9 @@ Cuando nos posicionamos encima de cada producto y hacemos click con el botón iz
 **3º)** Escribir en la terminal: node tienda.js, con el que dejamos funcionando el puerto 8001 en mi caso.
 
 **4º)** En un buscador de Google como Chrome, ponemos localhost:8001 ya que estamos trabajando en el mismo ordenador, o si queremos acceder desde el teléfono móvil debemos poner la dirección IP de la siguiente forma: http://192.168.1.41:8001 en mi caso (pondré una captura de mi movil para verificar que funciona)
+
 <img src="https://raw.githubusercontent.com/raulruizs/LTAW-Practicas/main/P1/L3/imagenes/NodeLift.jpg" width="300" height="650">
+
 
 
 **5º)** Ya puedes navegar por la tienda pinchando en los 3 productos y elegir el que más te guste. Si pulsas el botón de retorno a tienda, volverás a la página principal.
