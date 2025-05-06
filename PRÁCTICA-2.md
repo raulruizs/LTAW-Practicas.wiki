@@ -23,7 +23,7 @@ También he implementado:
 
 El **stock se representa visualmente** y se reduce al añadir al carrito, aunque **no se modifica en el JSON**, solo de forma visual con `localStorage`.
 
-## Manual de usuario
+# Manual de usuario
 
 1º) Tener descargados todos los archivos y tener instalado Node.js en el sistema.  
 Puedes verificarlo con el comando `node -v`. En mi caso, tengo la versión `v22.14.0`.
@@ -32,3 +32,14 @@ Puedes verificarlo con el comando `node -v`. En mi caso, tengo la versión `v22.
 
 ```bash
 node tiendafinal.js
+
+# Mejoras
+- Control de stock visual en el navegador, usando localStorage, sin alterar el JSON.
+
+- Carrito persistente mediante cookies.
+
+- Formulario de compra con resumen visual del pedido antes de confirmar.
+
+- Login funcional que almacena el usuario y muestra que estás registrado.
+
+- Interfaz mejorada con estilos personalizados y más visual.
