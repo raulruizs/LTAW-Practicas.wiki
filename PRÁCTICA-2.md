@@ -25,13 +25,11 @@ El **stock se representa visualmente** y se reduce al añadir al carrito, aunque
 
 # Manual de usuario
 
-1º) Tener descargados todos los archivos y tener instalado Node.js en el sistema.  
+**1º)** Tener descargados todos los archivos y tener instalado Node.js en el sistema.  
 Puedes verificarlo con el comando `node -v`. En mi caso, tengo la versión `v22.14.0`.
 
-2º) Abrir un terminal en VSCode y ejecutar el servidor con:
+**2º)** Abrir un terminal en VSCode y ejecutar el servidor con:
 
-```bash
-node tiendafinal.js
 
 # Mejoras
 - Control de stock visual en el navegador, usando localStorage, sin alterar el JSON.
