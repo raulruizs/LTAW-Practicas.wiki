@@ -2,20 +2,8 @@
 
 # Documentación técnica
 
-## Estructura del proyecto
-\`\`\`plaintext
-P3/
-├── public/
-│   ├── index.html      # Interfaz web del chat
-│   ├── style.css       # Estilos de la aplicación
-│   ├── client.js       # Lógica cliente (Socket.IO)
-│   └── notificacion.mp3# Sonido al recibir mensajes
-├── server.js           # Lógica servidor (Express + Socket.IO)
-├── package.json        # Dependencias y scripts
-└── package-lock.json   # Bloqueo de versiones
-\`\`\`
 
-## Servidor (\`server.js\`)
+## Servidor (`server.js`)
 - Implementado en **Node.js** usando los paquetes **express** y **socket.io**.
 - Escucha en el puerto **8080**.
 - Sirve los recursos estáticos de la carpeta \`public/\`.
@@ -32,7 +20,7 @@ P3/
   - Escucha evento \`typing\` del cliente.
   - Propaga a todos (menos emisor) quién está escribiendo.
 
-## Cliente (\`public/client.js\`)
+## Cliente (`client.js`)
 - Se conecta al servidor con \`io()\`.
 - Almacena el **nickname** en \`localStorage\` tras iniciar sesión.
 - Emite:
@@ -65,9 +53,7 @@ P3/
    npm install
    \`\`\`
 3. Iniciar el servidor:
-   \`\`\`bash
-   npm start
-   # ó directamente: node server.js
+    node server.js
    \`\`\`
 4. Abrir el navegador en:
    \`\`\`
@@ -92,6 +78,6 @@ P3/
 
 # Mejoras implementadas
 
-- 🎵 **Notificaciones sonoras** al recibir mensajes.
-- 🆔 **Nicknames** persistentes mediante \`localStorage\`.
-- ⌨️ **Indicador "X está escribiendo…"** en tiempo real.
+-  **Notificaciones sonoras** al recibir mensajes.
+-  Permitir que los usuarios tengan **nicknames**
+-  **Indicador "X está escribiendo…"** en tiempo real.
