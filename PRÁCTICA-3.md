@@ -40,7 +40,7 @@
 # Manual de usuario
 
 ## Requisitos previos
-- Tener instalado **Node.js** (v18+ recomendado).
+- Tener instalado **Node.js**
 - Contar con el repositorio clonado en local.
 
 ## Instalación y arranque
@@ -74,7 +74,6 @@
    - \`/hello\` → saludo del servidor.
    - \`/date\` → fecha y hora.
 
----
 
 # Mejoras implementadas
 
