@@ -1,7 +1,4 @@
-# Enlace a la práctica 3
-**[https://github.com/raulruizs/LTAW-Practicas/tree/main/P3](https://github.com/raulruizs/LTAW-Practicas/tree/main/P3)**
-
----
+# Enlace a la práctica 3: **[https://github.com/raulruizs/LTAW-Practicas/tree/main/P3](https://github.com/raulruizs/LTAW-Practicas/tree/main/P3)**
 
 # Documentación técnica
 
