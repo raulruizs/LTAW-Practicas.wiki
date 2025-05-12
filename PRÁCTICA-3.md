@@ -8,9 +8,9 @@
 - Escucha en el puerto **8080**.
 - Sirve los recursos estáticos de la carpeta \`public/\`.
 - Gestiona conexiones de clientes:
-  1. Al conectar, emite un mensaje de bienvenida solo al cliente nuevo.
-  2. Re-emite a todos el aviso de "nuevo usuario conectado".
-  3. Procesa mensajes que comienzan con \`/\` como comandos:
+1.   Al conectar, emite un mensaje de bienvenida solo al cliente nuevo.
+2.   Re-emite a todos el aviso de "nuevo usuario conectado".
+3.   Procesa mensajes que comienzan con \`/\` como comandos:
      - \`/help\`: lista de comandos disponibles.
      - \`/list\`: número de usuarios conectados.
      - \`/hello\`: saludo del servidor.
