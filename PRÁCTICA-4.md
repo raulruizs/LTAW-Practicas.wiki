@@ -14,7 +14,7 @@
 ## Servidor (`server.js`)
 - Basado en Express y Socket.IO.
 - Escucha en el puerto **8080**.
-- Sirve archivos estáticos y `index.html`.
+- Sirve archivos estáticos y el `index.html`.
 - Gestiona eventos de socket:
   - Mensaje normal, comandos `/help`, `/list`, `/hello`, `/date`.
   - Indicador "escribiendo" (evento `typing`).
@@ -22,15 +22,15 @@
 - Informa al proceso principal del número de usuarios y mensajes entrantes.
 
 ## Interfaz gráfica (`index.html`, `style.css`, `client.js`)
-- HTML adaptado con CSS para estilo moderno y centrado.
+- HTML adaptado con CSS en color azul y centrado.
 - `client.js` gestiona:
-  - Entrada de mensajes (Enter o botón).
+  - Entrada de mensajes (Enter o botón tienes las dos opciones).
   - Indicador "escribiendo...".
   - Almacenamiento del usuario con `localStorage`.
   - Sonido de notificación al recibir mensajes.
-  - Diferencia visual de mensajes propios y de otros.
+  - Diferencia visual de mensajes propios y de otros usuarios.
 - Muestra información técnica en una caja lateral:
-  - IP local, versiones de entorno, número de usuarios.
+  - IP local, versiones de entorno, número de usuarios...
 
 
 # 📖 Manual de usuario
