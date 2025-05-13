@@ -37,7 +37,7 @@
 
 ---
 
-# Manual de usuario
+# 📖 Manual de usuario
 
 ## Requisitos previos
 - Tener instalado **Node.js**
