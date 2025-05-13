@@ -42,5 +42,7 @@
 ## Instalación y ejecución
 
 cd ruta/a/LTAW-Practicas/P4/Electron
+
 npm install
+
 npm start
