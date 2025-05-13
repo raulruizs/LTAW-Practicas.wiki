@@ -15,7 +15,7 @@ Trabajo con un index.html en el que se forma esta página web y un index.css en 
 
 Cuando nos posicionamos encima de cada producto y hacemos click con el botón izquierdo, nos lleva a otra página con la descripción del producto y su precio.
 
-# Manual de usuario
+# 📖 Manual de usuario
 **1º)** Tener descargados todos los archivos y extensiones necesarios para trabajar desde vscode, en mi caso he necesitado instalado nodejs en mi pc. Todas las especificaciones y ayudas necesarias las he encontrado principalmente en los archivos de la asignatura S2 y S3.
 
 **2º)** Abrir un terminal en vscode y escribir node -v para confirmar que tienes instalado el archivo y empezar a utilizar nodejs; Te debe salir la versión, en mi caso la v22.14.0
